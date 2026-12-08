@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main" android:orientation="horizontal"
+    android:weightSum="2" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:weightSum="3">
+        <RelativeLayout android:id="@+id/layoutManila"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgmanila" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99253DA4">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU MANILA" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@+id/layoutLaguna"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bglaguna" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99888A0B">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU LAGUNA" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@+id/layoutClark"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgclark" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99253DA4">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU CLARK" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:weightSum="4">
+        <RelativeLayout android:id="@+id/layoutMoa"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgmoa" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99888A0B">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU MOA" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@+id/layoutDasma"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgdasma" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99253DA4">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU DASMA" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@+id/layoutFairview"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgfairview" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99888A0B">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU FAIRVIEW" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@+id/layoutNazareth"
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:clickable="true"
+            android:focusable="true">
+            <ImageView android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/bgnazareth" android:scaleType="centerCrop"
+                android:contentDescription="@null" />
+            <LinearLayout android:layout_width="match_parent"
+                android:layout_height="match_parent" android:gravity="center"
+                android:background="#99253DA4">
+                <TextView android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:gravity="center"
+                    android:text="NU NAZARETH" android:textColor="#FFFFFF"
+                    android:textSize="26sp" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>
